@@ -1,8 +1,13 @@
 **Welcome to the WebSystemsDev Mad Trivia Journal!**
 
+## Week 4
+
+Learn about Design Methods and think about how to apply them for our project. 
+Make a decision on the subject.
+
 ## Week 5
 
-Inspect the project proposals and submit our topic for the project.
+Inspect one more time the project proposals and submit our topic for the project.
 
 ##  Week 6 
 

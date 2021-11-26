@@ -1,4 +1,4 @@
-**Welcome to the WebSystemsDev wiki!**
+**Welcome to the WebSystemsDev Mad Trivia Journal!**
 
 ## Week 5
 

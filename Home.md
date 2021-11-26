@@ -22,8 +22,13 @@ Finalize and look over the requested deliverables before uploading on Github.
 * Scholarly HTML Technical Report
 * Design sketches from POV User interaction
 
-## Week 9
+## Week 10
 
-## Week 9
+## Week 11
 
-## Week 9
+## Week 12
+
+## Week 13
+
+## Week 14
+

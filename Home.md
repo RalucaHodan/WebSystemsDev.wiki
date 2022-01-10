@@ -28,12 +28,24 @@ Finalize and look over the requested deliverables before uploading on Github.
 * Design sketches from POV User interaction
 
 ## Week 10
+* Check project after feedback
+* Think of how to develop it better and add new ideas
 
 ## Week 11
-
+* Holidays
 ## Week 12
+* Plan what is possible to implement
+* Research about Angular Framework, Angular Material and CSS 
 
 ## Week 13
 
+Finalize Project
+* Try to create a partly functional application
+* Finish Technical Report 
+* Create Use Case Diagramas
+* Create User Guide 
+
 ## Week 14
+
+Present Final Project 
 

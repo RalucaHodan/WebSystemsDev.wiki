@@ -32,7 +32,7 @@ Finalize and look over the requested deliverables before uploading on Github.
 * Think of how to develop it better and add new ideas
 
 ## Week 11
-* Holidays
+* Holidays :)
 ## Week 12
 * Plan what is possible to implement
 * Research about Angular Framework, Angular Material and CSS 
